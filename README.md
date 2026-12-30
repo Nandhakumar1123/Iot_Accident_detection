@@ -163,6 +163,10 @@ Accident Detected?
 ## 👨‍💻 Author
 
 **Nandhakumar D**
+**Mirdhula R**
+**Mohameed Wassem M*
+** Navadeep T**
+
 
 ---
 
