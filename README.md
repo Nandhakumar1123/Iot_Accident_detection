@@ -160,12 +160,12 @@ Accident Detected?
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Authors
 
-**Nandhakumar D**
-**Mirdhula R**
-**Mohameed Wassem M*
-** Navadeep T**
+- **Nandhakumar D**
+- **Mirdhula R**
+- **Mohameed Wassem M**
+- **Navadeep T**
 
 
 ---
